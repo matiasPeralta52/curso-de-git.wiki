@@ -12,5 +12,6 @@ Confirmo que la configuracion fue exitosa.
 
 Si me equivoque, puedo borrar utilizando el siguiente comando.
 
-   git config --global --unset <variable>
+    git config --global --unset <variable>
+
 
