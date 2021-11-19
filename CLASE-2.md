@@ -10,8 +10,9 @@ Con el objetivo de no entorpecer el trabajo ageno y poder solicitar ayuda si es 
 
 `git merge <nombre_de_rama_principal_de_Trabajo>`
 
-3) Resolvemos los conflictos si es que los hay. Si no llega a ver, vamos directo al paso 4. Si llega a ver algun conflicto es necesario resoverlo y hacer un nuevo commit explicando que se resolvio. 
+3) Resolvemos los conflictos si es que los hay. Si no llega a ver, vamos directo al paso 4. Si llega a ver algun conflicto es necesario resoverlo y hacer un nuevo commit explicando que se resolvio. Cuando ocurra un conflicto, los archivos donde Git no puedo resolver el conflicto solo, entran a un estado espacial llamado 'unmerge'. Debemos resolver el conflicto y crear un nuevo commit. 
 
+`git status`
 `git add .`
 `git commit -m "Mensaje explicando que decision tomaste"`
 
